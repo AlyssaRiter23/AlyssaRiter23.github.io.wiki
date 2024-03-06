@@ -2,4 +2,4 @@
 ***
 **Alyssa Riter**
 Computer Science and Engineering Student at the University of Notre Dame
-image::https://drive.google.com/file/d/1wiCsca23XNuLzBo9atuEyogoYvo3Sstl/view[Photo of Alyssa Riter in London ]
+![AlyssaRiterPhoto](https://github.com/AlyssaRiter23/AlyssaRiter23.github.io/assets/144466330/19291fe0-8496-492d-b1cf-c4ace2a97d38)
